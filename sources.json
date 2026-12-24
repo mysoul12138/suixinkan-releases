@@ -1,11 +1,16 @@
 {
   "version": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-12-24",
   "default": "normal",
   "sources": [
     {
       "key": "normal",
       "name": "普通源 · 1080P",
+      "url": "https://suixinkan.oss-cn-hangzhou.aliyuncs.com/lzizy.json"
+    },
+    {
+      "key": "backup",
+      "name": "备用源 · 1080P",
       "url": "http://fty.888484.xyz/tv"
     },
     {
